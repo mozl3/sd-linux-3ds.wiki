@@ -6,6 +6,6 @@ Create 2 partitions on SD using the following partition scheme (using something 
 ```
 Format the partitions:
 ```
-mkfs.vfat /dev/sdx1
-mkfs.ext4 /dev/sdx2
+# mkfs.vfat /dev/sdx1
+# mkfs.ext4 /dev/sdx2
 ```
