@@ -36,3 +36,4 @@ Unmount /dev/sdx1
 
 ### Linux-3DS is now installed.
 
+Continue to [[Choosing an OS]]
