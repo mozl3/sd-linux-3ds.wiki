@@ -3,7 +3,7 @@
 [[Requirements]]
 
 * [[Formatting SD]]
-
+* [[Installing Linux-3DS]]
 * [[Installing from tarball]] (Prebuilt OS)
 * [[Installing ALARM]] (Arch-based only)
 * [[Installing Debian]]
