@@ -9,3 +9,5 @@ Format the partitions:
 # mkfs.vfat /dev/sdx1
 # mkfs.ext4 /dev/sdx2
 ```
+
+Continue to [[Installing Linux-3DS]]
