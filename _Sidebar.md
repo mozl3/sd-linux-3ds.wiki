@@ -1,7 +1,8 @@
 [[Home]]
 
-[[Requirements]]
+Installing
 
+* [[Requirements]]
 * [[Formatting SD]]
 * [[Installing Linux-3DS]]
 * [[Installing from tarball]] (Prebuilt OS)
@@ -10,6 +11,6 @@
 
 * [[Autoboot to SD]] (Optional)
 
-[[Development]]
+Development
 
 * [[Create your own tarball from rootfs]]
