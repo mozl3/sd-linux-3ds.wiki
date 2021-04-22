@@ -1,0 +1,1 @@
+`# tar -czpf rootfs.tar.gz /mnt/root/.`
