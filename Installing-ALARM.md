@@ -1,6 +1,7 @@
 ## Requirements
 * [pacman.conf](https://gist.githubusercontent.com/mozl3/0b5e0305aac6339d0576cac172bd6072/raw/0cc093326fc441b12fd1d1365bc0f41f92fc0973/pacman.conf)
 * arch-install-scripts installed
+* armv6 compatible host or qemu-arm-static and binfmt support for x86
 ## Installing
 
 ```
@@ -17,3 +18,5 @@ Example for installing python 3:
 # pacstrap -C pacman.conf -G -M /mnt/root/ python
 ```
 Check [archlinuxarm.org](https://archlinuxarm.org/packages) for a list of available packages.
+
+## Installing 3DS specific packages (Soon™)
