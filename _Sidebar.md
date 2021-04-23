@@ -17,3 +17,4 @@ Installing
 Development
 
 * [[Create your own tarball from rootfs]]
+* [[Create your own zImage]]
