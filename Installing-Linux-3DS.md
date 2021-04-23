@@ -3,9 +3,9 @@
 * [arm9linuxfw.bin](https://github.com/linux-3ds/arm9linuxfw/releases/download/latest/arm9linuxfw.bin)
 * zImage
 
-    * [sdboot](https://github.com/mozl3/sd-linux-3ds/releases/download/latest/zImage) 
+    * [sdboot](https://github.com/mozl3/sd-linux-3ds/releases/latest/download/zImage) 
 
-    * [standard](https://github.com/linux-3ds/linux/releases/download/latest/zImage) ([[Using standard zImage]])
+    * [standard](https://github.com/linux-3ds/linux/releases/latest/download/zImage) ([[Using standard zImage]])
 
 * A Device Tree Blob for your device 
 
