@@ -5,16 +5,16 @@
 
     * [sdboot](https://github.com/mozl3/sd-linux-3ds/releases/latest/download/zImage) 
 
-    * [standard](https://github.com/linux-3ds/linux/releases/latest/download/zImage) ([[Using standard zImage]])
+    * [standard](https://github.com/linux-3ds/linux/releases/download/latest/zImage) ([[Using standard zImage]])
 
 * A Device Tree Blob for your device 
 
     Old 2DS/3DS:
-    * [sdboot](https://github.com/mozl3/sd-linux-3ds/releases/download/latest/nintendo3ds_ctr.dtb) 
+    * [sdboot](https://github.com/mozl3/sd-linux-3ds/releases/latest/download/nintendo3ds_ctr.dtb) 
     * [standard](https://github.com/linux-3ds/linux/releases/download/latest/nintendo3ds_ctr.dtb) 
 
     New 2DS/3DS:
-    * [sdboot](https://github.com/mozl3/sd-linux-3ds/releases/download/latest/nintendo3ds_ktr.dtb) (Currently unsupported)
+    * [sdboot](https://github.com/mozl3/sd-linux-3ds/releases/latest/download/nintendo3ds_ktr.dtb) (Currently unsupported)
     * [standard](https://github.com/linux-3ds/linux/releases/download/latest/nintendo3ds_ktr.dtb) 
 
 ## Installation
