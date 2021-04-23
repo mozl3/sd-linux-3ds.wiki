@@ -1,7 +1,12 @@
 ## Requirements
 * [firm_linux_loader.firm](https://github.com/linux-3ds/firm_linux_loader/releases/download/latest/firm_linux_loader.firm)
 * [arm9linuxfw.bin](https://github.com/linux-3ds/arm9linuxfw/releases/download/latest/arm9linuxfw.bin)
-* [zImage](https://github.com/linux-3ds/linux/releases/download/latest/zImage) 
+* zImage
+
+    * [sdboot](https://github.com/mozl3/sd-linux-3ds/releases/download/latest/zImage) 
+
+    * [standard](https://github.com/linux-3ds/linux/releases/download/latest/zImage) ([[Using standard zImage]])
+
 * A Device Tree Blob for your device
 
     Old 2DS/3DS:
