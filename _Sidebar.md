@@ -1,4 +1,4 @@
-# Warning: This is still experimental
+# Warning: This is still experimental and incomplete
 # Don't follow this unless you know what you're doing
 
 [[Home]]
@@ -12,6 +12,7 @@ Installing
 * [[Installing from tarball]] (Prebuilt OS)
 * [[Installing ALARM]] (Arch-based only)
 * [[Installing Debian]]
+* [[Using standard zImage]]
 
 
 Development
