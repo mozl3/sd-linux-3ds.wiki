@@ -1,3 +1,6 @@
+# Warning: This is still experimental
+# Don't follow this unless you know what you're doing
+
 [[Home]]
 
 Installing
