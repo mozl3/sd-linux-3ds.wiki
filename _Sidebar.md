@@ -3,6 +3,8 @@
 
 [[Home]]
 
+[[Current status]]
+
 Installing
 
 * [[Requirements]]
