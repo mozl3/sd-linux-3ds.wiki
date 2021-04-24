@@ -4,7 +4,7 @@
 
 Create a block device with major 254 (virtblk) and minor 1 (partition number)
 Check /proc/devices for more details
-only the second mknod is required, first was added for completeness# 
+only the second mknod is required, first was added for completeness
 
 # mknod /dev/mmcblk1p1 b 254 1
 # mknod /dev/mmcblk1p2 b 254 2
