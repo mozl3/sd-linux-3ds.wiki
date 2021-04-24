@@ -2,7 +2,7 @@
 ```
 # mount /dev/sdx2 /mnt
 # mkdir /mnt/root
-# tar -xpf tarball.tar.gz -C /mnt/root/.
+# tar -xvpf tarball.tar.gz -C /mnt/
 # umount /mnt
 ```
 
