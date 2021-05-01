@@ -1,4 +1,4 @@
-# Warning: This is still experimental and incomplete
+# Rewrite needed, don't follow
 # Don't follow this unless you know what you're doing
 
 [[Home]]
