@@ -12,6 +12,7 @@ Installing
 * [[Installing Linux-3DS]]
 * [[Choosing an OS]]
 * [[Installing from tarball]] (Prebuilt OS)
+* [[Installing Void]]
 * [[Installing ALARM]] (Arch-based only)
 * [[Installing Debian]]
 * [[Using standard zImage]]
@@ -20,4 +21,5 @@ Installing
 Development
 
 * [[Create your own tarball from rootfs]]
-* [[Create your own zImage]]
+* [[Setting up buildtools]] (Custom zImage/dtbs)
+* [[Overlays]]
